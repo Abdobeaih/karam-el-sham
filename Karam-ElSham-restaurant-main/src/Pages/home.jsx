@@ -12,7 +12,7 @@ const specials = [
     id: 40,
     name: "عرض العائلة",
     desc: "بوكس الأصحاب - تشكيلة شاورما ووجبات.",
-    image: "/menu/family-combo.png",
+    image: "/menu/family-combo.webp",
     price: 300,
   },
   {
@@ -26,7 +26,7 @@ const specials = [
     id: 42,
     name: "وجبة اليوم",
     desc: "صنية الحريفة - تشكيلة مشويات",
-    image: "/menu/sp-3.png",
+    image: "/menu/sp-3.webp",
     price: 200,
   },
 ];
@@ -59,7 +59,7 @@ const specials = [
                 alt={item.name}
                 className="w-full h-80 object-cover transition-transform duration-700 group-hover:scale-110"
                 onError={(e) => {
-                  e.target.src = "/menu/sp-3.png"; // fallback image
+                  e.target.src = "/menu/sp-3.webp"; // fallback image
                 }}
               />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>

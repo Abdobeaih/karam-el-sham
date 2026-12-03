@@ -97,18 +97,21 @@ export default function Footer() {
           <div className="flex justify-center md:justify-start gap-5 mt-5 text-lg animate-fadeInUp stagger-4">
             <a
               href="#"
+              aria-label="فيسبوك"
               className="hover:text-[var(--ks-yellow)] transition-all duration-300 transform hover:scale-125 hover:rotate-12 p-2 rounded-full hover:bg-white/10"
             >
               <Facebook size={22} />
             </a>
             <a
               href="#"
+              aria-label="إنستغرام"
               className="hover:text-[var(--ks-yellow)] transition-all duration-300 transform hover:scale-125 hover:rotate-12 p-2 rounded-full hover:bg-white/10"
             >
               <Instagram size={22} />
             </a>
             <a
               href="#"
+              aria-label="واتساب"
               className="hover:text-[var(--ks-yellow)] transition-all duration-300 transform hover:scale-125 hover:rotate-12 p-2 rounded-full hover:bg-white/10"
             >
               <MessageCircle size={22} />

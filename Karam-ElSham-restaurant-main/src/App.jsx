@@ -16,12 +16,12 @@ import {  useEffect, useState } from "react";
 
 function App() {
   // src/App.jsx
-  const [loading, setLoading] = useState(true);
-  const [showLoader, setShowLoader] = useState(true);
+  const [loading, setLoading] = useState(false);
+  const [showLoader, setShowLoader] = useState(false);
 
   useEffect(() => {
     // Simulate data fetching
-    const timer = setTimeout(() => setLoading(false), 1500);
+    const timer = setTimeout(() => setLoading(false), 0);
 
     return () => clearTimeout(timer);
   }, []);
