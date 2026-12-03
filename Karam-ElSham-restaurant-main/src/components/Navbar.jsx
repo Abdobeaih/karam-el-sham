@@ -61,6 +61,8 @@ export default function Navbar() {
 
         <button
           onClick={() => setIsOpen(!isOpen)}
+          aria-label={isOpen ? "إغلاق القائمة" : "فتح القائمة"}
+          aria-expanded={isOpen}
           className="md:hidden text-[var(--ks-yellow)] hover:scale-110 transition-transform duration-300 p-2 rounded-lg hover:bg-white/10"
         >
           {isOpen ? <X size={28} /> : <Menu size={28} />}

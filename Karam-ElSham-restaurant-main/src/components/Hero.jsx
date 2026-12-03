@@ -1,5 +1,5 @@
 import React from "react";
-import heroImg from "../assets/hero.png";
+import heroImg from "../assets/hero.webp";
 import { Link } from "react-router";
 
 export default function Hero() {
@@ -45,6 +45,9 @@ export default function Hero() {
         <div className="flex justify-center md:justify-end max-w-300px animate-fadeInRight">
           <img
             src={heroImg}
+            width={500}
+            height={350}
+            fetchPriority="high"
             alt="وجبة شامية"
             className="rounded-3xl shadow-2xl w-full md:w-[400px] lg:w-[500px] h-64 md:h-[350px] object-cover border-4 border-white hover-lift hover-glow transition-all duration-500"
           />
